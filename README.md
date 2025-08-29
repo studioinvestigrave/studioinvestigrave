@@ -1,4 +1,5 @@
-## Hi there 👋
+![17564317227065545944572509293938](https://github.com/user-attachments/assets/0e0656f9-b02f-4b1e-8639-de3479e145bf)
+
 
 <!--
 **studioinvestigrave/studioinvestigrave** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
